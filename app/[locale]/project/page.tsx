@@ -1,15 +1,13 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import Link from "next/link";
 import {
   ArrowRight,
   ArrowUpRight,
-  Check,
   Code2,
   ExternalLink,
   Github,
-  Globe2,
   Monitor,
-  Network,
   ScanLine,
   Smartphone,
   Sparkles,
@@ -49,7 +47,6 @@ export default async function ProjectPage({ params }: { params: Promise<{ locale
   const project = copy.project;
   const mainSiteUrl = getMainSiteUrl(locale);
   const downloadUrl = getMainSiteUrl(locale, "/download");
-  const mainToolsUrl = getMainSiteUrl(locale, "/tools");
 
   return (
     <div lang={localeToLanguageTag(locale)} className="brand-wash min-h-dvh overflow-x-hidden">
@@ -161,54 +158,24 @@ export default async function ProjectPage({ params }: { params: Promise<{ locale
           </div>
         </section>
 
-        <section id="contribute" className="scroll-mt-28 border-y border-border/70 bg-primary/[0.035]" aria-labelledby="contribute-title">
-          <div className="mx-auto w-full max-w-7xl px-4 py-20 sm:px-8 sm:py-28">
-            <div className="grid gap-8 lg:grid-cols-[0.72fr_1.28fr] lg:gap-16">
-              <div>
-                <p className="text-sm font-semibold text-primary">{project.contributeLabel}</p>
-                <h2 id="contribute-title" className="mt-3 text-3xl font-semibold tracking-[-0.04em] sm:text-5xl">{project.contributeTitle}</h2>
-                <p className="mt-5 text-base leading-8 text-muted-foreground">{project.contributeIntro}</p>
-                <div className="mt-8 flex flex-col gap-3 sm:flex-row lg:flex-col xl:flex-row">
-                  <a href={mainToolsUrl} target="_blank" rel="noreferrer" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border border-primary/25 bg-background px-5 text-sm font-semibold text-primary transition-colors hover:border-primary/50 hover:bg-primary/[0.05] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">{project.mainToolsAction}<Globe2 className="size-4" aria-hidden="true" /></a>
-                  <a href={`${REPOSITORY_URL}/fork`} target="_blank" rel="noreferrer" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-primary px-5 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"><Github className="size-4" aria-hidden="true" />Fork</a>
-                </div>
-              </div>
+        <section className="border-y border-border/70 bg-primary/[0.035]">
+          <div className="mx-auto grid w-full max-w-7xl gap-5 px-4 py-20 sm:px-8 sm:py-24 lg:grid-cols-[1.15fr_0.85fr]">
+            <article className="rounded-3xl border border-primary/15 bg-background p-7 shadow-sm sm:p-10">
+              <Users className="size-7 text-primary" strokeWidth={1.7} aria-hidden="true" />
+              <p className="mt-7 text-sm font-semibold text-primary">{project.contributeCta.label}</p>
+              <h2 className="mt-3 max-w-2xl text-3xl font-semibold tracking-[-0.04em] sm:text-4xl">{project.contributeCta.title}</h2>
+              <p className="mt-5 max-w-2xl text-sm leading-8 text-muted-foreground">{project.contributeCta.body}</p>
+              <Link href={`/${locale}/contribute`} className="mt-8 inline-flex min-h-12 items-center gap-2 rounded-xl bg-primary px-5 text-sm font-semibold text-primary-foreground shadow-[0_12px_30px_rgba(90,68,253,0.2)] transition-[transform,background-color] duration-200 hover:-translate-y-0.5 hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background">
+                {project.contributeCta.action}<ArrowRight className="size-4" aria-hidden="true" />
+              </Link>
+            </article>
 
-              <ol className="space-y-4">
-                {project.workflow.map((step, index) => (
-                  <li key={step.title} className="grid gap-4 rounded-2xl border border-border/80 bg-background/90 p-5 shadow-sm sm:grid-cols-[3.25rem_1fr] sm:p-6">
-                    <span className="grid size-11 place-items-center rounded-xl bg-primary text-sm font-bold text-primary-foreground">{String(index + 1).padStart(2, "0")}</span>
-                    <div>
-                      <h3 className="text-lg font-semibold tracking-tight">{step.title}</h3>
-                      <p className="mt-2 text-sm leading-7 text-muted-foreground">{step.body}</p>
-                    </div>
-                  </li>
-                ))}
-              </ol>
-            </div>
-
-            <div className="mt-12 grid gap-5 lg:grid-cols-[1fr_0.62fr]">
-              <article className="rounded-3xl border border-border bg-background p-7 shadow-sm sm:p-9">
-                <Network className="size-7 text-primary" strokeWidth={1.7} aria-hidden="true" />
-                <h3 className="mt-6 text-2xl font-semibold tracking-tight">{project.rulesTitle}</h3>
-                <ul className="mt-6 grid gap-4 sm:grid-cols-2">
-                  {project.rules.map((rule) => (
-                    <li key={rule} className="flex gap-3 text-sm leading-7 text-foreground/90">
-                      <span className="mt-1 grid size-5 shrink-0 place-items-center rounded-full bg-primary text-primary-foreground"><Check className="size-3" aria-hidden="true" /></span>
-                      {rule}
-                    </li>
-                  ))}
-                </ul>
-                <a href={`${REPOSITORY_URL}/blob/main/CONTRIBUTING.md`} target="_blank" rel="noreferrer" className="mt-8 inline-flex min-h-11 items-center gap-2 rounded-xl border border-border px-4 text-sm font-semibold transition-colors hover:border-primary/40 hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">{project.guideAction}<ArrowUpRight className="size-4" aria-hidden="true" /></a>
-              </article>
-
-              <article className="rounded-3xl border border-primary/15 bg-primary/[0.075] p-7 sm:p-9">
-                <Sparkles className="size-7 text-primary" strokeWidth={1.7} aria-hidden="true" />
-                <h3 className="mt-6 text-2xl font-semibold tracking-tight">{project.licenseTitle}</h3>
-                <p className="mt-4 text-sm leading-8 text-muted-foreground">{project.licenseBody}</p>
-                <a href={REPOSITORY_URL} target="_blank" rel="noreferrer" className="mt-7 inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"><Github className="size-4" aria-hidden="true" />{project.repositoryAction}<ArrowRight className="size-4" aria-hidden="true" /></a>
-              </article>
-            </div>
+            <article className="rounded-3xl border border-primary/15 bg-primary/[0.075] p-7 sm:p-10">
+              <Sparkles className="size-7 text-primary" strokeWidth={1.7} aria-hidden="true" />
+              <h2 className="mt-7 text-2xl font-semibold tracking-tight">{project.licenseTitle}</h2>
+              <p className="mt-4 text-sm leading-8 text-muted-foreground">{project.licenseBody}</p>
+              <a href={REPOSITORY_URL} target="_blank" rel="noreferrer" className="mt-7 inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"><Github className="size-4" aria-hidden="true" />{project.repositoryAction}<ArrowRight className="size-4" aria-hidden="true" /></a>
+            </article>
           </div>
         </section>
       </main>

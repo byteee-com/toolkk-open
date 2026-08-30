@@ -148,7 +148,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
             <Image src="/logo.jpg" alt="" width={240} height={240} className="absolute -bottom-10 -right-8 size-52 rounded-[2.5rem] opacity-[0.08] grayscale dark:opacity-[0.12]" aria-hidden="true" />
           </Link>
 
-          <Link href={`/${locale}/project#contribute`} className="group min-h-[340px] rounded-3xl border border-primary/10 bg-[linear-gradient(145deg,color-mix(in_oklab,var(--primary)_5%,var(--card)),color-mix(in_oklab,var(--primary)_10%,var(--card)))] p-7 shadow-sm transition-[transform,border-color,box-shadow] duration-200 hover:-translate-y-1 hover:border-primary/30 hover:shadow-[0_20px_54px_rgba(90,68,253,0.13)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:p-9">
+          <Link href={`/${locale}/contribute`} className="group min-h-[340px] rounded-3xl border border-primary/10 bg-[linear-gradient(145deg,color-mix(in_oklab,var(--primary)_5%,var(--card)),color-mix(in_oklab,var(--primary)_10%,var(--card)))] p-7 shadow-sm transition-[transform,border-color,box-shadow] duration-200 hover:-translate-y-1 hover:border-primary/30 hover:shadow-[0_20px_54px_rgba(90,68,253,0.13)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:p-9">
             <Users className="size-7 text-primary" strokeWidth={1.7} aria-hidden="true" />
             <p className="mt-6 text-sm font-semibold text-primary">{home.contribute.label}</p>
             <h2 className="mt-2 max-w-lg text-3xl font-semibold leading-tight tracking-[-0.035em]">{home.contribute.title}</h2>

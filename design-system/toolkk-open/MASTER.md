@@ -7,7 +7,7 @@ This file records the selected Product Design direction for the open-source edit
 - Light, calm, editorial product page using ToolKK's existing identity.
 - Pale blue-lavender atmosphere, white surfaces, black typography, and ToolKK purple as the only strong accent.
 - Concise homepage hierarchy: hero, four product benefits, open tools, project and contribution entrances.
-- The detailed product story and contribution process live on the project page rather than the homepage.
+- The detailed product story lives on the project page; contribution workflow and rules live on a dedicated contribution page.
 
 ## Core tokens
 
