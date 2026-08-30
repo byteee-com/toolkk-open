@@ -126,7 +126,7 @@ export const ToolTextarea = forwardRef<HTMLTextAreaElement, ToolTextareaProps>(
               onClick={onClick}
               disabled={isDisabled}
               className={cn(
-                "h-11 w-11 transition-colors hover:bg-muted",
+                "h-8 w-8 transition-colors hover:bg-muted", // 稍微调大一点，放在外部不那么拥挤
                 activeColorClass
               )}
             >
@@ -173,7 +173,7 @@ export const ToolTextarea = forwardRef<HTMLTextAreaElement, ToolTextareaProps>(
                 text={value}
                 size="icon"
                 variant="ghost"
-                className="h-11 w-11"
+                className="h-8 w-8"
                 disabled={!value}
                 onCopySuccess={onCopySuccess}
               />

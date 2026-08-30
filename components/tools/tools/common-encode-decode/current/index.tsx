@@ -1,11 +1,10 @@
 "use client";
 
-import { ToolTabs } from "@/components/tools/common/ToolTabs";
 import EncoderDecoderTool from "@/components/tools/encoder-decoder-tool";
 import { useToolTracking } from "@/hooks/use-tool-tracking";
 import { useTranslations } from "next-intl";
-import { useEffect, useMemo, useState } from "react";
-import { getEncoderConfig, getSupportedEncoders } from "./encoder-configs";
+import { useEffect, useState } from "react";
+import { getEncoderConfig } from "./encoder-configs";
 
 interface ToolInfo {
   id?: string | number;
@@ -24,8 +23,6 @@ interface CommonEncoderToolProps {
 /**
  * 通用编码器工具组件
  * 根据 slug 动态加载对应的编码器配置
- * 支持 Tab 切换不同的编码器
- * 
  * 使用示例：
  * <CommonEncoderTool slug="base64-encode-decode" />
  */
@@ -37,10 +34,6 @@ export default function CommonEncoderTool({ slug, toolInfo }: CommonEncoderToolP
     tool: toolInfo,
     debounceMs: 3000  // 实时计算工具，3秒防抖
   });
-
-  // 将 supportedEncoders 转换为 ToolTabs 需要的格式
-  const encoderTabs = useMemo(() => getSupportedEncoders(), []);
-  const currentEncoder = slug || 'base64-encode-decode';
 
   // 跟踪结果变化，用于上报使用事件
   const [hasResult, setHasResult] = useState(false);
@@ -78,14 +71,6 @@ export default function CommonEncoderTool({ slug, toolInfo }: CommonEncoderToolP
 
   return (
     <div className="max-w-7xl mx-auto space-y-4">
-      {/* Encoder Selector - 使用 ToolTabs 组件，自动处理桌面端 Tabs / 移动端 Select */}
-      <ToolTabs
-        tabs={encoderTabs}
-        currentValue={currentEncoder}
-        layout="wrap"
-      />
-
-      {/* Encoder Tool */}
       <EncoderDecoderTool
         config={config}
         onResultChange={setHasResult}

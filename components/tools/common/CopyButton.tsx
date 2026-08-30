@@ -117,7 +117,7 @@ export function CopyButton({
       size={size}
       onClick={handleCopy}
       disabled={disabled || !text}
-      className={cn(isIconOnly && "min-h-11 min-w-11", className)}
+      className={className}
       data-snapdom-ignore={dataSnapdomIgnore}
     >
       {copied ? (

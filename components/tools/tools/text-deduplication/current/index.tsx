@@ -150,7 +150,7 @@ export default function TextDeduplication({ toolInfo }: { toolInfo?: ToolInfo })
                           size="icon"
                           variant="ghost"
                           className={cn(
-                            "h-5 w-5 opacity-60 hover:opacity-100 transition-opacity flex-shrink-0"
+                            "h-5 w-5 opacity-0 group-hover:opacity-100 transition-opacity flex-shrink-0"
                           )}
                           data-snapdom-ignore="true"
                         />
@@ -165,7 +165,7 @@ export default function TextDeduplication({ toolInfo }: { toolInfo?: ToolInfo })
                           size="icon"
                           variant="ghost"
                           className={cn(
-                            "h-5 w-5 opacity-60 hover:opacity-100 transition-opacity flex-shrink-0"
+                            "h-5 w-5 opacity-0 group-hover:opacity-100 transition-opacity flex-shrink-0"
                           )}
                           data-snapdom-ignore="true"
                         />
@@ -180,7 +180,7 @@ export default function TextDeduplication({ toolInfo }: { toolInfo?: ToolInfo })
                           size="icon"
                           variant="ghost"
                           className={cn(
-                            "h-5 w-5 opacity-60 hover:opacity-100 transition-opacity flex-shrink-0"
+                            "h-5 w-5 opacity-0 group-hover:opacity-100 transition-opacity flex-shrink-0"
                           )}
                           data-snapdom-ignore="true"
                         />
