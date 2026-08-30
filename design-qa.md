@@ -7,6 +7,7 @@
 - Desktop implementation viewport: `/Users/jasonz/Code/toolkk-open/artifacts/contribute-zh-desktop-viewport.png`
 - Mobile implementation viewport: `/Users/jasonz/Code/toolkk-open/artifacts/contribute-zh-mobile-viewport.png`
 - Dark-theme implementation viewport: `/Users/jasonz/Code/toolkk-open/artifacts/contribute-zh-dark.png`
+- Linked workflow-step viewport: `/Users/jasonz/Code/toolkk-open/artifacts/contribute-linked-steps.png`
 - Full-view style comparison: `/Users/jasonz/Code/toolkk-open/artifacts/contribute-style-comparison.png`
 - Focused header comparison: `/Users/jasonz/Code/toolkk-open/artifacts/header-badge-comparison.png`
 
@@ -38,6 +39,7 @@
 - `/zh`, `/zh-TW`, and `/en` contribution routes render localized titles and all five workflow steps.
 - Header navigation and homepage contribution CTA resolve to `/{locale}/contribute`.
 - Project page contribution CTA resolves to `/{locale}/contribute`; the full workflow is no longer embedded on the project page, while copyright/license content remains present.
+- Workflow step 01 links to the locale-matched ToolKK tools page; step 02 links to the repository Fork page. Both cards expose full-card pointer and keyboard targets with external-link labels.
 - Contribution navigation receives the active underline and `aria-current="page"` state.
 - Theme toggle was clicked in the browser and verified in both light and dark states.
 - Reduced-motion emulation disables both page entrance animations.
@@ -52,6 +54,9 @@
 4. Earlier finding — P1: contribution workflow and rules were embedded inside the project introduction page, mixing product context with the contributor task flow.
 5. Fix: added `/{locale}/contribute`, moved the five-step workflow and rules there, and replaced the project-page block with one concise entrance plus the separate license card.
 6. Post-fix evidence: browser route checks confirmed the new localized routes, correct CTA destinations, absence of the old flow on `/zh/project`, and a clean standalone contribution page.
+7. Earlier finding — P2: the first two workflow cards described external actions but were not themselves actionable.
+8. Fix: made step 01 open the localized ToolKK tools page and step 02 open GitHub's Fork route, with full-card hit areas, visible external-link icons, hover feedback, and focus rings.
+9. Post-fix evidence: `contribute-linked-steps.png` and browser DOM checks confirm two 598 × 148 px link targets, correct destinations, and no console errors.
 
 ## Implementation checklist
 
@@ -59,6 +64,7 @@
 - [x] Contribution flow has its own deep-linkable page.
 - [x] Project introduction contains only a concise contribution entrance.
 - [x] Search-first rule, code boundaries, PR details, and possible main-site listing are explicit.
+- [x] Search and Fork workflow cards open their corresponding external destinations.
 - [x] Simplified Chinese, Traditional Chinese, and English are complete.
 - [x] Light/dark themes, active navigation, keyboard focus, and reduced motion are supported.
 - [x] Desktop, mobile portrait, and landscape layouts have no horizontal overflow.

@@ -88,15 +88,37 @@ export default async function ContributePage({ params }: { params: Promise<{ loc
             </div>
 
             <ol className="mt-12 grid gap-4 lg:grid-cols-2">
-              {contribute.workflow.map((step, index) => (
-                <li key={step.title} className={`${index === contribute.workflow.length - 1 ? "lg:col-span-2" : ""} grid gap-5 rounded-2xl border border-border/80 bg-background/90 p-6 shadow-sm sm:grid-cols-[3.5rem_1fr] sm:p-7`}>
-                  <span className="grid size-12 place-items-center rounded-xl bg-primary text-sm font-bold text-primary-foreground">{String(index + 1).padStart(2, "0")}</span>
-                  <div>
-                    <h3 className="text-lg font-semibold tracking-tight">{step.title}</h3>
-                    <p className="mt-2 max-w-3xl text-sm leading-7 text-muted-foreground">{step.body}</p>
-                  </div>
-                </li>
-              ))}
+              {contribute.workflow.map((step, index) => {
+                const stepHref = index === 0 ? mainToolsUrl : index === 1 ? `${REPOSITORY_URL}/fork` : undefined;
+                const stepAction = index === 0 ? contribute.mainToolsAction : contribute.forkAction;
+
+                return (
+                  <li
+                    key={step.title}
+                    className={`${index === contribute.workflow.length - 1 ? "lg:col-span-2" : ""} relative grid gap-5 rounded-2xl border border-border/80 bg-background/90 p-6 shadow-sm sm:grid-cols-[3.5rem_1fr] sm:p-7 ${stepHref ? "group cursor-pointer transition-[transform,border-color,box-shadow,background-color] duration-200 hover:-translate-y-0.5 hover:border-primary/35 hover:bg-background hover:shadow-[0_16px_38px_rgba(90,68,253,0.1)]" : ""}`}
+                  >
+                    {stepHref && (
+                      <a
+                        href={stepHref}
+                        target="_blank"
+                        rel="noreferrer"
+                        aria-label={`${stepAction}: ${step.title}`}
+                        className="absolute inset-0 z-10 rounded-2xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background"
+                      >
+                        <span className="sr-only">{stepAction}</span>
+                      </a>
+                    )}
+                    <span className="grid size-12 place-items-center rounded-xl bg-primary text-sm font-bold text-primary-foreground">{String(index + 1).padStart(2, "0")}</span>
+                    <div>
+                      <h3 className="flex items-center gap-2 text-lg font-semibold tracking-tight">
+                        {step.title}
+                        {stepHref && <ArrowUpRight className="size-4 text-primary transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" />}
+                      </h3>
+                      <p className="mt-2 max-w-3xl text-sm leading-7 text-muted-foreground">{step.body}</p>
+                    </div>
+                  </li>
+                );
+              })}
             </ol>
           </div>
         </section>
