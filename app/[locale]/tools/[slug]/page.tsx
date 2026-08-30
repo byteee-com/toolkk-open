@@ -40,18 +40,15 @@ export default async function ToolPage({ params }: { params: Promise<{ locale: s
               <ArrowLeft className="size-4" aria-hidden="true" />
               {copy.back}
             </a>
-            <div className="flex flex-wrap items-center justify-end gap-2">
-              <span className="rounded-full border border-border bg-card px-3 py-1.5 font-mono text-xs text-muted-foreground">{copy.local}</span>
-              <a
-                href={getMainToolUrl(locale, slug)}
-                target="_blank"
-                rel="noreferrer"
-                className="inline-flex min-h-11 items-center gap-2 rounded-full border border-primary/30 bg-primary/[0.06] px-4 text-sm font-medium text-primary transition-colors hover:border-primary hover:bg-primary hover:text-primary-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
-              >
-                {copy.openOriginal}
-                <ExternalLink className="size-4" aria-hidden="true" />
-              </a>
-            </div>
+            <a
+              href={getMainToolUrl(locale, slug)}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex min-h-11 items-center gap-2 rounded-full border border-primary/30 bg-primary/[0.06] px-4 text-sm font-medium text-primary transition-colors hover:border-primary hover:bg-primary hover:text-primary-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+            >
+              {copy.openOriginal}
+              <ExternalLink className="size-4" aria-hidden="true" />
+            </a>
           </header>
 
           <section className="mb-7 border-b border-border pb-7">

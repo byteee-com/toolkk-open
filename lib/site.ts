@@ -57,7 +57,7 @@ export const SITE_COPY = {
       document: "查看完整贡献指南",
     },
     footer: { repository: "开源仓库", mainSite: "工具匠主网站", rights: "工具匠贡献者" },
-    toolPage: { back: "全部工具", local: "浏览器本地运行", openOriginal: "在工具匠打开" },
+    toolPage: { back: "全部工具", openOriginal: "在工具匠打开" },
   },
   "zh-TW": {
     brand: "工具匠開源版本",
@@ -94,7 +94,7 @@ export const SITE_COPY = {
       document: "查看完整貢獻指南",
     },
     footer: { repository: "開源儲存庫", mainSite: "工具匠主網站", rights: "工具匠貢獻者" },
-    toolPage: { back: "全部工具", local: "瀏覽器本機執行", openOriginal: "在工具匠開啟" },
+    toolPage: { back: "全部工具", openOriginal: "在工具匠開啟" },
   },
   en: {
     brand: "ToolKK Open Source",
@@ -131,7 +131,7 @@ export const SITE_COPY = {
       document: "Read the full contribution guide",
     },
     footer: { repository: "Source repository", mainSite: "ToolKK main website", rights: "ToolKK contributors" },
-    toolPage: { back: "All tools", local: "Runs locally in your browser", openOriginal: "Open on ToolKK" },
+    toolPage: { back: "All tools", openOriginal: "Open on ToolKK" },
   },
 } satisfies Record<ToolLocale, unknown>;
 
