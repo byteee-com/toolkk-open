@@ -36,23 +36,23 @@
 
 :root {
   color-scheme: light;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
+  --background: oklch(0.985 0.012 274);
+  --foreground: oklch(0.17 0.025 268);
   --card: oklch(1 0 0);
-  --card-foreground: oklch(0.145 0 0);
+  --card-foreground: oklch(0.17 0.025 268);
   --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.145 0 0);
+  --popover-foreground: oklch(0.17 0.025 268);
   --primary: oklch(0.59 0.2 277);
   --primary-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.97 0 0);
-  --secondary-foreground: oklch(0.205 0 0);
-  --muted: oklch(0.97 0 0);
-  --muted-foreground: oklch(0.556 0 0);
-  --accent: oklch(0.97 0 0);
-  --accent-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.957 0.02 274);
+  --secondary-foreground: oklch(0.22 0.03 268);
+  --muted: oklch(0.957 0.02 274);
+  --muted-foreground: oklch(0.5 0.035 268);
+  --accent: oklch(0.955 0.025 274);
+  --accent-foreground: oklch(0.22 0.03 268);
   --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.922 0 0);
-  --input: oklch(0.922 0 0);
+  --border: oklch(0.89 0.025 274);
+  --input: oklch(0.89 0.025 274);
   --ring: oklch(0.59 0.2 277);
 }
 
@@ -98,8 +98,27 @@ body {
 
 .brand-wash {
   background:
-    radial-gradient(circle at 12% 10%, color-mix(in oklab, var(--primary) 10%, transparent), transparent 28rem),
-    linear-gradient(180deg, color-mix(in oklab, var(--primary) 3%, var(--background)), var(--background) 36rem);
+    radial-gradient(circle at 12% 8%, color-mix(in oklab, var(--primary) 11%, transparent), transparent 30rem),
+    radial-gradient(circle at 84% 17%, color-mix(in oklab, #a9c5ff 28%, transparent), transparent 27rem),
+    linear-gradient(180deg, color-mix(in oklab, var(--primary) 2.5%, var(--background)), var(--background) 42rem);
+}
+
+.hero-ecosystem-glow {
+  background: radial-gradient(circle, color-mix(in oklab, var(--primary) 20%, transparent), color-mix(in oklab, #b7d0ff 10%, transparent) 38%, transparent 68%);
+  filter: blur(8px);
+}
+
+@keyframes page-in {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-page-in {
+  animation: page-in 420ms ease-out both;
+}
+
+.animate-page-in-delayed {
+  animation: page-in 480ms 100ms ease-out both;
 }
 
 a, button {
@@ -117,4 +136,6 @@ button:disabled { cursor: not-allowed; }
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
+  .animate-page-in,
+  .animate-page-in-delayed { animation: none; }
 }
