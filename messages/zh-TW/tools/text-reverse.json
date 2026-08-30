@@ -1,0 +1,21 @@
+{
+  "title": "文字翻轉",
+  "description": "線上將文字內容倒序排列，支援水平翻轉（字元反轉）和垂直翻轉（行順序反轉）。",
+  "labels": {
+    "input": "輸入文字",
+    "flipMode": "翻轉模式",
+    "horizontal": "水平翻轉",
+    "vertical": "垂直翻轉"
+  },
+  "placeholder": "輸入文字...",
+  "exampleText": "Hello\nWorld\n123",
+  "actions": {
+    "clear": "清空",
+    "copy": "複製結果",
+    "copySuccess": "複製成功"
+  },
+  "results": {
+    "output": "翻轉結果"
+  },
+  "emptyState": "輸入文字開始翻轉"
+}

@@ -1,0 +1,24 @@
+{
+  "title": "文字行數統計",
+  "description": "線上統計文字的字元數、字數、行數、位元組數等資訊。",
+  "labels": {
+    "input": "輸入文字"
+  },
+  "placeholder": "在此輸入或貼上文字...",
+  "exampleText": "Hello World\nThis is a test\nLine 3\n中文測試\n多行文字示例",
+  "results": {
+    "title": "統計結果"
+  },
+  "stats": {
+    "chars": "字元數 (Total Chars)",
+    "charsNoSpace": "字元數 (無空格)",
+    "words": "單詞數 (Words)",
+    "lines": "總行數 (Lines)",
+    "linesNonEmpty": "非空行數",
+    "bytes": "位元組數 (Bytes)"
+  },
+  "actions": {
+    "clear": "清空"
+  },
+  "emptyState": "輸入文字檢視統計"
+}

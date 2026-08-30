@@ -1,0 +1,10 @@
+{
+  "noPadding": "無填充",
+  "urlSafe": "URL 安全模式",
+  "encodeAll": "編碼所有字元",
+  "encodeComponent": "編碼 Component (vs URI)",
+  "withoutPercent": "不含 %",
+  "delimiter": "分隔符",
+  "selectEncoder": "選擇編碼器",
+  "addSpace": "新增空格"
+}

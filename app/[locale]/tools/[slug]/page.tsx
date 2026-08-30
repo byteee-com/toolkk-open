@@ -3,11 +3,14 @@ import { ArrowLeft } from "lucide-react";
 import { NextIntlClientProvider } from "next-intl";
 import { notFound } from "next/navigation";
 import { ToolWidget } from "@/components/tool-widget";
+import { SiteFooter } from "@/components/site-footer";
+import { SiteHeader } from "@/components/site-header";
 import { getMessages } from "@/lib/messages";
+import { SITE_COPY, SUPPORTED_LOCALES, isSupportedLocale, localeToLanguageTag } from "@/lib/site";
 import { getPublicTool, normalizeLocale, PUBLIC_TOOLS } from "@/lib/tools";
 
 export function generateStaticParams() {
-  return ["zh", "en"].flatMap((locale) => PUBLIC_TOOLS.map((tool) => ({ locale, slug: tool.slug })));
+  return SUPPORTED_LOCALES.flatMap((locale) => PUBLIC_TOOLS.map((tool) => ({ locale, slug: tool.slug })));
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string; slug: string }> }): Promise<Metadata> {
@@ -15,23 +18,23 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const tool = getPublicTool(slug);
   if (!tool) return {};
   const locale = normalizeLocale(localeParam);
-  return { title: `${tool.title[locale]} · ToolKK Open`, description: tool.description[locale] };
+  return { title: `${tool.title[locale]} · ${SITE_COPY[locale].brand}`, description: tool.description[locale] };
 }
 
 export default async function ToolPage({ params }: { params: Promise<{ locale: string; slug: string }> }) {
   const { locale: localeParam, slug } = await params;
-  if (!["zh", "en"].includes(localeParam)) notFound();
+  if (!isSupportedLocale(localeParam)) notFound();
   const locale = normalizeLocale(localeParam);
   const tool = getPublicTool(slug);
   if (!tool) notFound();
 
-  const copy = locale === "zh"
-    ? { back: "全部工具", local: "浏览器本地运行" }
-    : { back: "All tools", local: "Runs locally in your browser" };
+  const copy = SITE_COPY[locale].toolPage;
 
   return (
     <NextIntlClientProvider locale={locale} messages={getMessages(locale, tool)}>
-      <main id="main-content" lang={locale === "zh" ? "zh-CN" : "en"} className="mx-auto min-h-dvh w-full max-w-7xl px-4 py-6 sm:px-8 lg:py-10">
+      <div lang={localeToLanguageTag(locale)} className="min-h-dvh bg-background">
+        <SiteHeader locale={locale} compact />
+        <main id="main-content" className="mx-auto w-full max-w-7xl px-4 py-6 sm:px-8 lg:py-10">
         <header className="mb-8 flex flex-wrap items-center justify-between gap-4">
           <a href={`/${locale}`} className="inline-flex min-h-11 items-center gap-2 rounded-lg px-2 text-sm text-muted-foreground transition-colors hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">
             <ArrowLeft className="size-4" aria-hidden="true" />
@@ -48,10 +51,12 @@ export default async function ToolPage({ params }: { params: Promise<{ locale: s
           </div>
         </section>
 
-        <section aria-label={tool.title[locale]} className="rounded-3xl border border-border bg-card/70 p-4 shadow-2xl shadow-black/20 sm:p-6 lg:p-8">
+        <section aria-label={tool.title[locale]} className="rounded-3xl border border-border bg-card p-4 shadow-lg shadow-primary/5 sm:p-6 lg:p-8">
           <ToolWidget tool={tool} />
         </section>
-      </main>
+        </main>
+        <SiteFooter locale={locale} />
+      </div>
     </NextIntlClientProvider>
   );
 }

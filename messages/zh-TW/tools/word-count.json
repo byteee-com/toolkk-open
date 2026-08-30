@@ -1,0 +1,22 @@
+{
+  "title": "文字字數統計",
+  "description": "線上統計文字的字元數、單詞數、漢字數、行數等。",
+  "labels": {
+    "input": "輸入文字"
+  },
+  "placeholder": "輸入文字...",
+  "actions": {
+    "clear": "清空"
+  },
+  "stats": {
+    "chars": "字元總數",
+    "charsNoSpace": "字元(不含空格)",
+    "words": "英文單詞",
+    "cnChars": "中文字元",
+    "lines": "總行數",
+    "linesNonEmpty": "非空行數",
+    "paragraphs": "段落數"
+  },
+  "emptyState": "輸入文字開始統計",
+  "exampleText": "這是一個示例文字。\nThis is an example text.\n\n你可以在這裡輸入或貼上你的文字內容，工具會自動統計字元數、單詞數、行數等資訊。"
+}

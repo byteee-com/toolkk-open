@@ -1,0 +1,26 @@
+{
+  "title": "文字去除重複項",
+  "description": "線上去除文字列表中的重複行，支援忽略大小寫、去除空格。",
+  "labels": {
+    "input": "輸入文字列表"
+  },
+  "placeholder": "輸入每一行一個專案的列表...",
+  "exampleText": "蘋果\n香蕉\n蘋果\n橙子\n香蕉\n蘋果\n葡萄",
+  "options": {
+    "ignoreCase": "忽略大小寫",
+    "trim": "去除首尾空格",
+    "ignoreEmpty": "去除空行"
+  },
+  "stats": {
+    "original": "原行數",
+    "result": "結果行數",
+    "removed": "移除行數"
+  },
+  "output": "去重結果",
+  "actions": {
+    "copySuccess": "複製成功",
+    "copy": "複製結果",
+    "clear": "清空"
+  },
+  "emptyState": "輸入文字開始去重"
+}

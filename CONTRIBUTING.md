@@ -10,4 +10,10 @@ Contributions must not require:
 - analytics or tracking
 - server-side execution
 
-Before opening a pull request, run `pnpm typecheck`, `pnpm lint`, and `pnpm build`. Keep each tool self-contained under `components/tools/tools/<slug>/current` and include both Chinese and English interface messages.
+Before opening a pull request:
+
+- Keep one pull request focused on one tool or one clear change.
+- Keep each tool self-contained under `components/tools/tools/<slug>/current`.
+- Include Simplified Chinese, Traditional Chinese, and English interface messages.
+- Explain how the change was tested.
+- Run `pnpm typecheck`, `pnpm lint`, and `pnpm build`.

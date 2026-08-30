@@ -1,0 +1,25 @@
+{
+  "title": "UNIX 時間戳轉換",
+  "description": "線上 UNIX 時間戳轉換工具，支援 Unix 時間戳和北京時間互轉。",
+  "now": "現在",
+  "start": "開始",
+  "stop": "停止",
+  "timestamp": "Unix 時間戳",
+  "datetime": "北京時間",
+  "unit": {
+    "second": "秒",
+    "millisecond": "毫秒"
+  },
+  "actions": {
+    "convert": "轉換",
+    "copy": "複製"
+  },
+  "common": {
+    "title": "常用時間戳",
+    "hour": "一小時後",
+    "day": "一天後",
+    "week": "一週後",
+    "month": "一月後",
+    "year": "一年後"
+  }
+}

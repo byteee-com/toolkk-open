@@ -1,6 +1,6 @@
-# ToolKK Open
+# 工具匠开源版本 / ToolKK Open Source
 
-ToolKK Open is a small collection of browser-only widgets extracted from the ToolKK website. It intentionally excludes accounts, payments, search, analytics, private APIs, databases, and production operations.
+ToolKK Open Source is a small collection of browser-only widgets extracted from the [ToolKK website](https://www.toolkk.com). It intentionally excludes accounts, payments, search, analytics, private APIs, databases, and production operations.
 
 ## Included tools
 
@@ -22,7 +22,13 @@ pnpm install
 pnpm dev
 ```
 
-Open `http://localhost:3000`. The default locale is Simplified Chinese; English is available at `/en`.
+Open `http://localhost:3000`. The default locale is Simplified Chinese. Traditional Chinese is available at `/zh-TW` and English at `/en`. The interface follows the ToolKK light and dark themes.
+
+The website repository link defaults to `https://github.com/byteee-com/toolkk-open`. Override it for a different public host with:
+
+```bash
+NEXT_PUBLIC_REPOSITORY_URL=https://your-public-repository.example
+```
 
 ## Validate
 
@@ -40,4 +46,4 @@ The ToolKK production backend, user system, payment system, admin tools, SEO ope
 
 ## License
 
-Code in this repository is licensed under the Apache License 2.0. ToolKK names and logos are not granted under that license.
+Code in this repository is licensed under the Apache License 2.0. ToolKK names, logos, and brand assets are not granted under that license.

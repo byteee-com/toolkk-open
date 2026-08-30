@@ -12,6 +12,12 @@ import enTextDeduplication from "@/messages/en/tools/text-deduplication.json";
 import enTextReverse from "@/messages/en/tools/text-reverse.json";
 import enTimestamp from "@/messages/en/tools/unix-timestamp-converter.json";
 import enWordCount from "@/messages/en/tools/word-count.json";
+import zhTWCommonEncoder from "@/messages/zh-TW/tools/common-encode-decode.json";
+import zhTWLineCount from "@/messages/zh-TW/tools/text-line-count.json";
+import zhTWTextDeduplication from "@/messages/zh-TW/tools/text-deduplication.json";
+import zhTWTextReverse from "@/messages/zh-TW/tools/text-reverse.json";
+import zhTWTimestamp from "@/messages/zh-TW/tools/unix-timestamp-converter.json";
+import zhTWWordCount from "@/messages/zh-TW/tools/word-count.json";
 
 const base = {
   zh: {
@@ -46,6 +52,22 @@ const base = {
       actions: { clear: "Clear", copy: "Copy" },
     },
   },
+  "zh-TW": {
+    common: { copyButton: { copy: "複製", copied: "已複製到剪貼簿", copyFailed: "複製失敗" } },
+    tool: {
+      chars: "字元",
+      encode: "編碼",
+      decode: "解碼",
+      input: "輸入",
+      inputPlaceholder: "輸入或貼上文字…",
+      outputPlaceholder: "結果會顯示在這裡…",
+      paste: "貼上",
+      pasteSuccess: "貼上成功",
+      pasteFailed: "無法讀取剪貼簿",
+      example: "範例",
+      actions: { clear: "清除", copy: "複製" },
+    },
+  },
 };
 
 const toolMessages = {
@@ -64,6 +86,14 @@ const toolMessages = {
     "text-reverse": enTextReverse,
     "unix-timestamp-converter": enTimestamp,
     "word-count": enWordCount,
+  },
+  "zh-TW": {
+    "common-encode-decode": zhTWCommonEncoder,
+    "text-line-count": zhTWLineCount,
+    "text-deduplication": zhTWTextDeduplication,
+    "text-reverse": zhTWTextReverse,
+    "unix-timestamp-converter": zhTWTimestamp,
+    "word-count": zhTWWordCount,
   },
 };
 
