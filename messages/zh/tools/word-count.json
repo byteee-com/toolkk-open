@@ -1,0 +1,22 @@
+{
+  "title": "文本字数统计",
+  "description": "在线统计文本的字符数、单词数、汉字数、行数等。",
+  "labels": {
+    "input": "输入文本"
+  },
+  "placeholder": "输入文本...",
+  "actions": {
+    "clear": "清空"
+  },
+  "stats": {
+    "chars": "字符总数",
+    "charsNoSpace": "字符(不含空格)",
+    "words": "英文单词",
+    "cnChars": "中文字符",
+    "lines": "总行数",
+    "linesNonEmpty": "非空行数",
+    "paragraphs": "段落数"
+  },
+  "emptyState": "输入文本开始统计",
+  "exampleText": "这是一个示例文本。\nThis is an example text.\n\n你可以在这里输入或粘贴你的文本内容，工具会自动统计字符数、单词数、行数等信息。"
+}

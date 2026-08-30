@@ -1,0 +1,24 @@
+{
+  "title": "Text Line Count",
+  "description": "Online tool to count characters, words, lines, bytes, etc. in text.",
+  "labels": {
+    "input": "Input Text"
+  },
+  "placeholder": "Enter or paste text here...",
+  "exampleText": "Hello World\nThis is a test\nLine 3\n中文测试\nMulti-line text example",
+  "results": {
+    "title": "Statistics"
+  },
+  "stats": {
+    "chars": "Total Characters",
+    "charsNoSpace": "Characters (No Spaces)",
+    "words": "Words",
+    "lines": "Total Lines",
+    "linesNonEmpty": "Non-empty Lines",
+    "bytes": "Bytes"
+  },
+  "actions": {
+    "clear": "Clear"
+  },
+  "emptyState": "Enter text to view statistics"
+}

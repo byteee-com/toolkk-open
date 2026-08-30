@@ -1,0 +1,26 @@
+{
+  "title": "UNIX 时间戳转换",
+  "description": "在线 UNIX 时间戳转换工具，支持 Unix 时间戳和北京时间互转。",
+  "now": "现在",
+  "start": "开始",
+  "stop": "停止",
+  "timestamp": "Unix 时间戳",
+  "datetime": "北京时间",
+  "unit": {
+    "second": "秒",
+    "millisecond": "毫秒"
+  },
+  "actions": {
+    "convert": "转换",
+    "copy": "复制"
+  },
+  "common": {
+    "title": "常用时间戳",
+    "hour": "一小时后",
+    "day": "一天后",
+    "week": "一周后",
+    "month": "一月后",
+    "year": "一年后"
+  }
+}
+

@@ -1,0 +1,10 @@
+{
+  "noPadding": "No padding",
+  "urlSafe": "URL safe mode",
+  "encodeAll": "Encode all characters",
+  "encodeComponent": "Encode Component (vs URI)",
+  "withoutPercent": "Without %",
+  "delimiter": "Delimiter",
+  "selectEncoder": "Select encoder",
+  "addSpace": "Add space"
+}

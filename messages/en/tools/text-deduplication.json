@@ -1,0 +1,26 @@
+{
+  "title": "Text Deduplication",
+  "description": "Online tool to remove duplicate lines from text list, with support for ignoring case and trimming spaces.",
+  "labels": {
+    "input": "Input Text List"
+  },
+  "placeholder": "Enter a list with one item per line...",
+  "exampleText": "apple\nbanana\napple\norange\nbanana\napple\ngrape",
+  "options": {
+    "ignoreCase": "Ignore Case",
+    "trim": "Trim Spaces",
+    "ignoreEmpty": "Remove Empty Lines"
+  },
+  "stats": {
+    "original": "Original Lines",
+    "result": "Result Lines",
+    "removed": "Removed Lines"
+  },
+  "output": "Deduplication Result",
+  "actions": {
+    "copySuccess": "Copied successfully",
+    "copy": "Copy Result",
+    "clear": "Clear"
+  },
+  "emptyState": "Enter text to start deduplication"
+}

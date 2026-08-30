@@ -1,0 +1,24 @@
+{
+  "title": "文本行数统计",
+  "description": "在线统计文本的字符数、字数、行数、字节数等信息。",
+  "labels": {
+    "input": "输入文本"
+  },
+  "placeholder": "在此输入或粘贴文本...",
+  "exampleText": "Hello World\nThis is a test\nLine 3\n中文测试\n多行文本示例",
+  "results": {
+    "title": "统计结果"
+  },
+  "stats": {
+    "chars": "字符数 (Total Chars)",
+    "charsNoSpace": "字符数 (无空格)",
+    "words": "单词数 (Words)",
+    "lines": "总行数 (Lines)",
+    "linesNonEmpty": "非空行数",
+    "bytes": "字节数 (Bytes)"
+  },
+  "actions": {
+    "clear": "清空"
+  },
+  "emptyState": "输入文本查看统计"
+}

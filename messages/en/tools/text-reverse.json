@@ -1,0 +1,21 @@
+{
+  "title": "Text Reverse",
+  "description": "Reverse text content online, supporting horizontal flip (character reverse) and vertical flip (line order reverse).",
+  "labels": {
+    "input": "Input Text",
+    "flipMode": "Flip Mode",
+    "horizontal": "Horizontal Flip",
+    "vertical": "Vertical Flip"
+  },
+  "placeholder": "Enter text...",
+  "exampleText": "Hello\nWorld\n123",
+  "actions": {
+    "clear": "Clear",
+    "copy": "Copy Result",
+    "copySuccess": "Copied successfully"
+  },
+  "results": {
+    "output": "Reversed Result"
+  },
+  "emptyState": "Enter text to start reversing"
+}

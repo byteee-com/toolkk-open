@@ -1,0 +1,22 @@
+{
+  "title": "Word Count",
+  "description": "Online tool to count characters, words, Chinese characters, lines, etc. in text.",
+  "labels": {
+    "input": "Input Text"
+  },
+  "placeholder": "Enter text...",
+  "actions": {
+    "clear": "Clear"
+  },
+  "stats": {
+    "chars": "Total Characters",
+    "charsNoSpace": "Characters (No Spaces)",
+    "words": "English Words",
+    "cnChars": "Chinese Characters",
+    "lines": "Total Lines",
+    "linesNonEmpty": "Non-empty Lines",
+    "paragraphs": "Paragraphs"
+  },
+  "emptyState": "Enter text to start counting",
+  "exampleText": "This is an example text.\n这是一个示例文本。\n\nYou can enter or paste your text content here, and the tool will automatically count characters, words, lines, and other information."
+}

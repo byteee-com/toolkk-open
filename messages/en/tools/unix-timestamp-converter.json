@@ -1,0 +1,26 @@
+{
+  "title": "UNIX Timestamp Converter",
+  "description": "Online UNIX timestamp converter, supports conversion between Unix timestamp and local time.",
+  "now": "Now",
+  "start": "Start",
+  "stop": "Stop",
+  "timestamp": "Unix Timestamp",
+  "datetime": "Date Time",
+  "unit": {
+    "second": "Seconds",
+    "millisecond": "Milliseconds"
+  },
+  "actions": {
+    "convert": "Convert",
+    "copy": "Copy"
+  },
+  "common": {
+    "title": "Common Timestamps",
+    "hour": "1 Hour Later",
+    "day": "1 Day Later",
+    "week": "1 Week Later",
+    "month": "1 Month Later",
+    "year": "1 Year Later"
+  }
+}
+

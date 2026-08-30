@@ -1,0 +1,26 @@
+{
+  "title": "文本去除重复项",
+  "description": "在线去除文本列表中的重复行，支持忽略大小写、去除空格。",
+  "labels": {
+    "input": "输入文本列表"
+  },
+  "placeholder": "输入每一行一个项目的列表...",
+  "exampleText": "苹果\n香蕉\n苹果\n橙子\n香蕉\n苹果\n葡萄",
+  "options": {
+    "ignoreCase": "忽略大小写",
+    "trim": "去除首尾空格",
+    "ignoreEmpty": "去除空行"
+  },
+  "stats": {
+    "original": "原行数",
+    "result": "结果行数",
+    "removed": "移除行数"
+  },
+  "output": "去重结果",
+  "actions": {
+    "copySuccess": "复制成功",
+    "copy": "复制结果",
+    "clear": "清空"
+  },
+  "emptyState": "输入文本开始去重"
+}
